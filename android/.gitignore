@@ -1,0 +1,19 @@
+# Android 工程忽略项（仓库根另有全局忽略时可合并）
+*.iml
+.gradle/
+local.properties
+/.idea/
+.DS_Store
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+
+# JVM 崩溃日志
+hs_err_pid*.log
+replay_pid*.log

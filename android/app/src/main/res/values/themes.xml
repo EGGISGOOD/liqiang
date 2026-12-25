@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose 全接管 UI，XML 主题仅作应用外壳（启动页 Compose 化见 PSD 3.2） -->
+    <style name="Theme.Liqiang" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
