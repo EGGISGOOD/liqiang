@@ -7,6 +7,7 @@
 ## 项目结构
 
 - `力强二手交易平台-产品PSD文档.md` — 产品设计规范，任何设计变更需同步更新此文件
+- `android-technical-design.md` — Android 端技术方案（技术栈、模块划分、API 契约、里程碑）
 - `src/`（待建）— 前端源码，建议按文档模块划分：discovery / selling / messaging / transaction / profile
 - `assets/`（待建）— 静态资源，图片与字体去重后存放
 - 禁止提交 Stitch 导出的历史版本文件（黄色/英文版，见文档第 5.2 节）
